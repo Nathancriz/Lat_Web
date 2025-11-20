@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <title>EXPRESSGO | Logistik Lintas Benua</title>
+    <link rel="icon" href="Asset/img/Logo_Web.png" type="image/png"> 
+    
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="Asset/bootstrap-4.6.2-dist/css/bootstrap.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#page-top">
+                <img src="Asset/img/Logo_Web.png" alt="EXPRESSGO Logo" id="navbar-logo">
+                <span class="brand-text">EXPRESSGO</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="#lacak">Lacak Paket Anda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ongkir">Kalkulator Ongkir</a></li>
+                    <li class="nav-item"><a class="nav-link nav-button" href="#kirim">Kirim Paket Sekarang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tentang">Tentang Kami</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#bantuan">Pusat Bantuan / FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <section class="masthead">
+        <div class="container d-flex h-100 align-items-center">
+            <div class="mx-auto text-center">
+                <h1 class="mx-auto my-0 text-uppercase">Logistik Secepat Cahaya</h1>
+                <h2 class="text-white-50 mx-auto mt-2 mb-5">Pengiriman Lintas Benua yang Aman dan Terpercaya.</h2>
+                <a class="btn btn-primary btn-xl" href="#kirim">Kirim Paket Sekarang</a>
+            </div>
+        </div>
+    </section>
+    <section class="page-section" id="kirim">
+        <div class="container">
+            <div class="row text-center">
+                
+                <div class="col-lg-4">
+                    <div class="feature-item p-4">
+                        <img class="img-fluid mb-4 delivery-icon" src="Asset/img/Paket_Kargo.jpeg" alt="Pengiriman Kargo">
+                        <h3 class="h4 mb-2">Pengiriman Kargo</h3>
+                        <p class="text-white-50">kami menyediakan solusi pengiriman paket kargo yang efisien dan terjamin untuk bisnis maupun individu. Layanan kami mencakup pengiriman lokal, antar-pulau, dan internasional dengan berbagai pilihan moda transportasi (darat, laut, udara)</p>
+                    </div>
+                </div>
+    
+                <div class="col-lg-4">
+                    <div class="feature-item p-4">
+                        <img class="img-fluid mb-4 delivery-icon" src="Asset/img/Paket_Reguler.jpeg" alt="Pengiriman Reguler">
+                        <h3 class="h4 mb-2">Pengiriman Reguler</h3>
+                        <p class="text-white-50">Kami menawarkan layanan pengiriman paket reguler harian untuk semua kebutuhan Anda, dari dokumen penting hingga barang belanjaan. Nikmati tarif yang kompetitif dan jaminan paket sampai di tangan penerima dengan aman.</p>
+                    </div>
+                </div>
+    
+                <div class="col-lg-4">
+                    <div class="feature-item p-4">
+                        <img class="img-fluid mb-4 delivery-icon" src="Asset/img/Paket_Sameday.jpeg" alt="Same Day Delivery">
+                        <h3 class="h4 mb-2">Same Day Delivery</h3>
+                        <p class="text-white-50">Butuh paket sampai tujuan secepat kilat? Layanan Same Day Delivery kami adalah solusi tercepat untuk kebutuhan mendesak Anda! Pesan sebelum batas waktu (cut-off) dan kami jamin paket Anda akan sampai di hari yang sama.</p>
+                    </div>
+                </div>
+    
+            </div>
+            </div>
+
+
+    </section>
+            <section class="page-section" id="lacak">
+                <div class="container">
+                    <h2 class="text-center mb-5 text-uppercase" style="color: #FF6600; font-weight: 800;">
+                        Lacak Paket Anda
+                    </h2>
+                    <p class="text-center text-white-50 mx-auto mb-5" style="max-width: 600px;">
+                        Masukkan nomor resi pengiriman Anda di bawah ini untuk melihat status terkini paket Anda secara real-time.
+                    </p>
+                    
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8 col-xl-6">
+                            <form id="trackingForm" class="form-inline custom-tracking-form">
+                                <div class="input-group w-100">
+                                    <input type="text" class="form-control form-control-lg custom-input" id="resiNumber" placeholder="Masukkan Nomor Resi Anda (Contoh: XPG0012345)" required>
+                                    <div class="input-group-append">
+                                        <button type="submit" class="btn btn-primary btn-lg" style="border-radius: 0 50rem 50rem 0;">
+                                            Lacak Sekarang
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                            <div id="trackingResult" class="mt-4 p-4 text-center" style="display: none; background-color: rgba(255, 255, 255, 0.05); border-radius: 5px;">
+                                </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </section>
+            <section class="page-section" id="ongkir">
+                <div class="container">
+                    <h2 class="text-center mb-5 text-uppercase" style="color: #FF6600; font-weight: 800;">
+                        Kalkulator Ongkir EXPRESSGO
+                    </h2>
+                    <p class="text-center text-white-50 mx-auto mb-5" style="max-width: 600px;">
+                        Dapatkan estimasi biaya pengiriman lintas benua Anda secara instan dan transparan.
+                    </p>
+                    
+                    <div class="row justify-content-center align-items-center">
+                        
+                        <div class="col-lg-6 mb-4 mb-lg-0">
+                            <div class="p-4" style="background-color: #0A192F; border-radius: 10px; border: 1px solid rgba(255, 102, 0, 0.3);">
+                                <form id="shippingCalculatorForm">
+                                    <div class="form-row">
+                                        <div class="form-group col-md-6">
+                                            <label for="originCity">Kota Asal</label>
+                                            <input type="text" class="form-control custom-input" id="originCity" placeholder="Contoh: Jakarta" required>
+                                        </div>
+                                        <div class="form-group col-md-6">
+                                            <label for="destinationCity">Kota Tujuan</label>
+                                            <input type="text" class="form-control custom-input" id="destinationCity" placeholder="Contoh: New York" required>
+                                        </div>
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group col-md-4">
+                                            <label for="weight">Berat Paket (Kg)</label>
+                                            <input type="number" class="form-control custom-input" id="weight" placeholder="Minimal 1 Kg" min="1" required>
+                                        </div>
+                                        <div class="form-group col-md-4">
+                                            <label for="dimension">P x L x T (cm)</label>
+                                            <input type="text" class="form-control custom-input" id="dimension" placeholder="Contoh: 30x20x10">
+                                        </div>
+                                        <div class="form-group col-md-4">
+                                            <label for="serviceType">Jenis Layanan</label>
+                                            <select id="serviceType" class="form-control custom-input" required>
+                                                <option value="">Pilih Layanan...</option>
+                                                <option value="reguler">Reguler</option>
+                                                <option value="kargo">Kargo</option>
+                                                <option value="sameday">Same Day (Lokal)</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="text-center mt-4">
+                                        <button type="submit" class="btn btn-primary btn-xl">
+                                            Hitung Biaya Sekarang
+                                        </button>
+                                    </div>
+                                </form>
+                                <div id="costResult" class="mt-4 p-3 text-center" style="display: none; background-color: rgba(255, 102, 0, 0.1); border: 1px dashed #FF6600; border-radius: 5px;">
+                                </div>
+                            </div>
+                        </div>
+        
+                        <div class="col-lg-4 offset-lg-1 d-none d-lg-block text-center">
+                            <img class="img-fluid rounded-lg" src="Asset/img/Kalkulator_Ongkir.png" alt="Ilustrasi Kalkulator dan Pengiriman Global" style="border: 2px solid #FF6600; max-height: 400px; box-shadow: 0 0 20px rgba(255, 102, 0, 0.5);">
+                        </div>
+        
+                    </div>
+                    
+                </div>
+            </section>
+            <section class="page-section" id="tentang">
+                <div class="container">
+                    <div class="row align-items-center">
+                        
+                        <div class="col-lg-6 mb-5 mb-lg-0">
+                            <h2 class="text-uppercase" style="color: #FF6600; font-weight: 800;">
+                                Tentang EXPRESSGO
+                            </h2>
+                            <h3 class="h4 mb-4 text-white-50">
+                                Kami menghubungkan dunia dengan kecepatan cahaya.
+                            </h3>
+                            <p class="lead">
+                                Didirikan dengan visi untuk menaklukkan tantangan logistik lintas benua, EXPRESSGO telah menjadi mitra terpercaya bagi bisnis dan individu yang membutuhkan kecepatan, keamanan, dan transparansi dalam setiap pengiriman.
+                            </p>
+                            <a class="btn btn-primary mt-3" href="#bantuan">Hubungi Tim Kami</a>
+                        </div>
+                        
+                        <div class="col-lg-6 d-flex justify-content-center">
+                            <img class="img-fluid rounded-lg shadow-lg" src="Asset/img/warehouse.jpg" alt="Kantor dan Operasi EXPRESSGO" style="max-height: 400px; border: 2px solid #FF6600;">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+    <section class="page-section" id="bantuan">
+        <div class="container">
+            <h2 class="text-center mb-5 text-uppercase" style="color: #FF6600; font-weight: 800;">
+                Pusat Bantuan & FAQ
+            </h2>
+            <p class="text-center text-white-50 mx-auto mb-5" style="max-width: 800px;">
+                Temukan jawaban cepat atas pertanyaan yang sering diajukan mengenai layanan, pelacakan, dan biaya pengiriman EXPRESSGO.
+            </p>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div id="faqAccordion">
+
+                        <div class="card custom-faq-card">
+                            <div class="card-header" id="headingOne">
+                                <h5 class="mb-0">
+                                    <button class="btn btn-link" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                        Bagaimana cara melacak paket saya?
+                                    </button>
+                                </h5>
+                            </div>
+                            <div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-parent="#faqAccordion">
+                                <div class="card-body text-white-50">
+                                    Anda dapat melacak paket dengan memasukkan Nomor Resi pada kolom "Lacak Paket Anda" yang tersedia di bagian atas halaman utama. Status paket Anda akan diperbarui secara real-time menggunakan teknologi pelacakan satelit kami.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card custom-faq-card">
+                            <div class="card-header" id="headingTwo">
+                                <h5 class="mb-0">
+                                    <button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        Berapa perkiraan waktu pengiriman untuk layanan lintas benua?
+                                    </button>
+                                </h5>
+                            </div>
+                            <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#faqAccordion">
+                                <div class="card-body text-white-50">
+                                    Layanan Kargo Udara Ekspres kami umumnya membutuhkan waktu 3-7 hari kerja tergantung tujuan dan proses bea cukai. Anda dapat menggunakan Kalkulator Ongkir untuk melihat estimasi waktu yang lebih spesifik.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card custom-faq-card">
+                            <div class="card-header" id="headingThree">
+                                <h5 class="mb-0">
+                                    <button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                        Apakah paket saya dilindungi asuransi?
+                                    </button>
+                                </h5>
+                            </div>
+                            <div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#faqAccordion">
+                                <div class="card-body text-white-50">
+                                    Ya, semua pengiriman lintas benua EXPRESSGO secara otomatis mendapatkan perlindungan asuransi standar. Opsi **asuransi tambahan** dengan nilai yang lebih tinggi tersedia saat Anda melakukan pemesanan paket.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center mt-5 p-4" style="border: 1px dashed #FF6600; border-radius: 10px;">
+                            <h4 class="h5" style="color: #FFFFFF;">Butuh bantuan lebih lanjut?</h4>
+                            <p class="text-white-50">Hubungi tim Customer Service kami 24/7.</p>
+                            <a href="mailto:support@expressgo.com" class="btn btn-primary">Kirim Email ke Customer Service</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="Asset/bootstrap-4.6.2-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
