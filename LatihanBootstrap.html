@@ -44,34 +44,102 @@
     </section>
     <section class="page-section" id="kirim">
         <div class="container">
+            <h2 class="text-center mb-5 text-uppercase" style="color: #FF6600; font-weight: 800;">
+                Jenis Delivery
+            </h2>
             <div class="row text-center">
-                
-                <div class="col-lg-4">
-                    <div class="feature-item p-4">
+    
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <a href="javascript:void(0);" 
+                       class="feature-item p-4 d-block"
+                       data-service-name="Pengiriman Kargo" 
+                       data-service-value="KARGO">
+                        
                         <img class="img-fluid mb-4 delivery-icon" src="Asset/img/Paket_Kargo.jpeg" alt="Pengiriman Kargo">
                         <h3 class="h4 mb-2">Pengiriman Kargo</h3>
                         <p class="text-white-50">kami menyediakan solusi pengiriman paket kargo yang efisien dan terjamin untuk bisnis maupun individu. Layanan kami mencakup pengiriman lokal, antar-pulau, dan internasional dengan berbagai pilihan moda transportasi (darat, laut, udara)</p>
-                    </div>
+                    </a>
                 </div>
-    
-                <div class="col-lg-4">
-                    <div class="feature-item p-4">
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <a href="javascript:void(0);" 
+                       class="feature-item p-4 d-block"
+                       data-service-name="Pengiriman Reguler" 
+                       data-service-value="REGULER">
+                        
                         <img class="img-fluid mb-4 delivery-icon" src="Asset/img/Paket_Reguler.jpeg" alt="Pengiriman Reguler">
                         <h3 class="h4 mb-2">Pengiriman Reguler</h3>
                         <p class="text-white-50">Kami menawarkan layanan pengiriman paket reguler harian untuk semua kebutuhan Anda, dari dokumen penting hingga barang belanjaan. Nikmati tarif yang kompetitif dan jaminan paket sampai di tangan penerima dengan aman.</p>
-                    </div>
+                    </a>
                 </div>
-    
-                <div class="col-lg-4">
-                    <div class="feature-item p-4">
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <a href="javascript:void(0);" 
+                       class="feature-item p-4 d-block"
+                       data-service-name="Same Day Delivery" 
+                       data-service-value="SAMEDAY">
+                        
                         <img class="img-fluid mb-4 delivery-icon" src="Asset/img/Paket_Sameday.jpeg" alt="Same Day Delivery">
                         <h3 class="h4 mb-2">Same Day Delivery</h3>
                         <p class="text-white-50">Butuh paket sampai tujuan secepat kilat? Layanan Same Day Delivery kami adalah solusi tercepat untuk kebutuhan mendesak Anda! Pesan sebelum batas waktu (cut-off) dan kami jamin paket Anda akan sampai di hari yang sama.</p>
+                    </a>
+                </div>
+            
+            </div>
+            
+            <div class="text-center mt-5">
+                <a class="btn btn-primary btn-xl" href="#kirim">Kirim Paket</a>
+            </div>
+            <section class="page-section" id="form-pengiriman">
+                <div class="container">
+                    <h2 class="text-center text-uppercase mb-5" style="color: #FF6600; font-weight: 800;">
+                        Formulir Pengiriman <span id="delivery-type-title"></span>
+                    </h2>
+                    
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <form id="deliveryForm" class="p-4" style="background-color: #0d2140; border-radius: 10px;">
+                                <input type="hidden" id="serviceType" name="serviceType" value="">
+            
+                                <h5 class="text-white mb-3 mt-0">Data Pengirim</h5>
+                                <div class="form-row">
+                                    <div class="form-group col-md-6">
+                                        <input type="text" class="form-control" placeholder="Nama Pengirim" required>
+                                    </div>
+                                    <div class="form-group col-md-6">
+                                        <input type="tel" class="form-control" placeholder="Nomor Telepon Pengirim" required>
+                                    </div>
+                                </div>
+            
+                                <h5 class="text-white mb-3 mt-4">Data Penerima</h5>
+                                <div class="form-row">
+                                    <div class="form-group col-md-6">
+                                        <input type="text" class="form-control" placeholder="Nama Penerima" required>
+                                    </div>
+                                    <div class="form-group col-md-6">
+                                        <input type="tel" class="form-control" placeholder="Nomor Telepon Penerima" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <textarea class="form-control" rows="3" placeholder="Alamat Lengkap Penerima" required></textarea>
+                                </div>
+            
+                                <h5 class="text-white mb-3 mt-4">Detail Paket</h5>
+                                <div class="form-row">
+                                    <div class="form-group col-md-6">
+                                        <input type="number" class="form-control" placeholder="Berat (Kg)" required>
+                                    </div>
+                                    <div class="form-group col-md-6">
+                                        <input type="text" class="form-control" placeholder="Deskripsi Isi Paket" required>
+                                    </div>
+                                </div>
+            
+                                <button type="submit" class="btn btn-primary btn-block mt-4">Kalkulasi dan Lanjutkan Pembayaran</button>
+                            </form>
+                        </div>
                     </div>
                 </div>
-    
-            </div>
-            </div>
+            </section>
 
 
     </section>
@@ -158,7 +226,7 @@
                         </div>
         
                         <div class="col-lg-4 offset-lg-1 d-none d-lg-block text-center">
-                            <img class="img-fluid rounded-lg" src="Asset/img/Kalkulator_Ongkir.png" alt="Ilustrasi Kalkulator dan Pengiriman Global" style="border: 2px solid #FF6600; max-height: 400px; box-shadow: 0 0 20px rgba(255, 102, 0, 0.5);">
+                            <img class="img-fluid rounded-lg" src="Asset/img/Kalkulator_Ongkir 2.jpg" alt="Ilustrasi Kalkulator dan Pengiriman Global" style="border: 2px solid #FF6600; max-height: 400px; box-shadow: 0 0 20px rgba(255, 102, 0, 0.5);">
                         </div>
         
                     </div>
@@ -183,13 +251,16 @@
                         </div>
                         
                         <div class="col-lg-6 d-flex justify-content-center">
-                            <img class="img-fluid rounded-lg shadow-lg" src="Asset/img/warehouse.jpg" alt="Kantor dan Operasi EXPRESSGO" style="max-height: 400px; border: 2px solid #FF6600;">
+                            <div id="delivery-stats-chart" class="p-4 w-100" style="background-color: #0d2140; border-radius: 10px; border: 2px solid #FF6600; min-height: 400px; box-shadow: 0 0 20px rgba(255, 102, 0, 0.5);">
+                                <h4 class="text-center mb-4" style="color: #FFFFFF;">
+                                    Grafik Peningkatan Volume Pengiriman Tahunan 🚀
+                                </h4>
+                                <canvas id="deliveryChart" style="max-height: 300px;"></canvas>
+                            </div>
                         </div>
-                    </div>
+                        </div>
                 </div>
             </section>
-        </div>
-    </section>
     <section class="page-section" id="bantuan">
         <div class="container">
             <h2 class="text-center mb-5 text-uppercase" style="color: #FF6600; font-weight: 800;">
@@ -256,9 +327,212 @@
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+            <section>
+ 
+            </section>
 
-    <script src="Asset/bootstrap-4.6.2-dist/js/bootstrap.bundle.min.js"></script>
-</body>
+            <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+
+            <script src="Asset/bootstrap-4.6.2-dist/js/bootstrap.bundle.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/chart.js@3.7.1/dist/chart.min.js"></script>
+            
+            <script>
+
+document.addEventListener('DOMContentLoaded', function() {
+
+    // =======================================================
+    // >>>  INISIALISASI CHART.JS <<<
+    // =======================================================
+    
+    const ctx = document.getElementById('deliveryChart');
+    if (ctx) {
+        new Chart(ctx, {
+            type: 'bar', 
+            data: {
+                labels: ['2021', '2022', '2023', '2024'],
+                datasets: [{
+                    label: 'Volume Pengiriman (x 1000)',
+                    
+                    data: [250, 480, 750, 920], 
+                    backgroundColor: 'rgba(255, 102, 0, 0.8)', // Warna Oranye EXPRESSGO
+                    borderColor: '#FF6600',
+                    borderWidth: 1,
+                    borderRadius: 5,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        labels: {
+                            color: 'rgba(255, 255, 255, 0.9)'
+                        }
+                    },
+                    title: {
+                        display: false,
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: {
+                            color: 'rgba(255, 255, 255, 0.1)'
+                        },
+                        ticks: {
+                            color: 'rgba(255, 255, 255, 0.7)'
+                        }
+                    },
+                    x: {
+                        grid: {
+                            color: 'rgba(255, 255, 255, 0.1)'
+                        },
+                        ticks: {
+                            color: 'rgba(255, 255, 255, 0.7)'
+                        }
+                    }
+                }
+            }
+        });
+    }
+    
+});
+                // Fungsi untuk mendapatkan tinggi header (digunakan untuk offset scroll)
+                function getHeaderHeight() {
+                    const navbar = document.getElementById('mainNav');
+                    // Mengembalikan tinggi navbar atau default 70px
+                    return navbar ? navbar.offsetHeight : 70;
+                }
+                
+                // =======================================================
+                // >>> SCROLLSPY (UPDATE ACTIVE NAV) <<<
+                // =======================================================
+                function updateActiveNav() {
+                    const scrollPos = window.pageYOffset;
+                    const headerHeight = getHeaderHeight();
+                    const navItems = document.querySelectorAll('#mainNav .nav-item');
+                    
+                    // Target semua elemen section yang memiliki ID
+                    const sections = document.querySelectorAll('section[id]'); 
+            
+                    // 1. Non-aktifkan semua item navigasi terlebih dahulu
+                    navItems.forEach(item => {
+                        item.classList.remove('active');
+                    });
+            
+                    // 2. Loop mundur melalui section untuk menemukan yang paling atas di viewport
+                    // Looping mundur lebih efisien untuk scrollspy
+                    for (let i = sections.length - 1; i >= 0; i--) {
+                        const currentSection = sections[i];
+                        const sectionTop = currentSection.offsetTop;
+            
+                        // Logika Scrollspy: Jika posisi scroll melewati bagian atas section
+                        
+                        if (scrollPos >= sectionTop - headerHeight - 20) {
+                            const targetId = currentSection.getAttribute('id');
+                            
+                            const correspondingLink = document.querySelector(`#mainNav a[href="#${targetId}"]`);
+            
+                            if (correspondingLink) {
+                                
+                                const parentNavItem = correspondingLink.closest('.nav-item');
+                                if (parentNavItem) {
+                                    parentNavItem.classList.add('active');
+                                }
+                            }
+                            
+                            // Setelah menemukan section yang aktif, hentikan loop
+                            break;
+                        }
+                    }
+                }
+            
+                document.addEventListener('DOMContentLoaded', function() {
+                    const navLinks = document.querySelectorAll('a.nav-link[href*="#"]:not([href="#"]), a.btn-primary.btn-xl[href*="#"]:not([href="#"])');
+                    
+                    // Tambahkan event listener untuk scroll
+                    window.addEventListener('scroll', updateActiveNav);
+                    
+                    // Panggil pertama kali untuk mengaktifkan link saat halaman dimuat 
+                    updateActiveNav();
+                    
+                    navLinks.forEach(link => {
+                        link.addEventListener('click', function (e) {
+                            const href = this.getAttribute('href');
+                            const target = document.querySelector(href);
+                            
+                            if (target) {
+                                e.preventDefault();
+                                
+                                // Logika Click: Tetap pertahankan aktivasi instan saat klik
+                                const parentNavListItem = this.closest('.nav-item');
+                                if (parentNavListItem) {
+                                    document.querySelectorAll('#mainNav .nav-item').forEach(item => {
+                                        item.classList.remove('active');
+                                    });
+                                    parentNavListItem.classList.add('active');
+                                }
+                                
+                                // Scroll Logic
+                                const top = target.getBoundingClientRect().top + window.pageYOffset - getHeaderHeight() - 8;
+                                
+                                window.scrollTo({ 
+                                    top: Math.max(0, top),
+                                    behavior: 'smooth' 
+                                });
+                                
+                                // Perbarui URL tanpa memicu loncatan
+                                history.replaceState(null, '', href);
+                                
+                                // Logika menutup menu saat mode mobile
+                                if (window.innerWidth < 992) {
+                                    $('#navbarResponsive').collapse('hide');
+                                }
+                            }
+                        });
+                    });
+                });
+                // ... (Kode JavaScript sebelumnya) ...
+
+document.addEventListener('DOMContentLoaded', function() {
+    // ... (Logika ScrollSpy dan Smooth Scroll) ...
+
+    // =======================================================
+    // >>> FUNGSI UNTUK MENAMPILKAN FORMULIR <<<
+    // =======================================================
+    const featureItems = document.querySelectorAll('#kirim .feature-item');
+    const formSection = document.getElementById('form-pengiriman');
+    const deliveryTitleSpan = document.getElementById('delivery-type-title');
+    const serviceTypeInput = document.getElementById('serviceType');
+    
+    
+    if (formSection && featureItems.length > 0) {
+        
+        featureItems.forEach(item => {
+            item.addEventListener('click', function() {
+                // 1. Ambil data pengiriman dari atribut item
+                const serviceName = this.getAttribute('data-service-name') || 'Layanan Reguler';
+                const serviceValue = this.getAttribute('data-service-value') || 'REG';
+                
+                // 2. Isi hidden input dan judul formulir
+                deliveryTitleSpan.textContent = `(${serviceName})`;
+                serviceTypeInput.value = serviceValue;
+
+                // 3. Tampilkan section formulir
+                formSection.style.display = 'block';
+                
+                // 4. Lakukan smooth scroll ke formulir
+                const targetTop = formSection.offsetTop - getHeaderHeight() - 15;
+                
+                window.scrollTo({ 
+                    top: Math.max(0, targetTop),
+                    behavior: 'smooth' 
+                });
+            });
+        });
+    }
+
+});
+            </script>
+ </body>
 </html>

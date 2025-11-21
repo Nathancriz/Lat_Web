@@ -6,14 +6,14 @@
 
 /* 1. Aturan Dasar dan Font */
 body {
-    font-family: 'Montserrat', sans-serif; /* Menggunakan font modern */
-    background-color: #0A192F; /* Latar belakang gelap, tema luar angkasa */
+    font-family: 'Montserrat', sans-serif; 
+    background-color: #0A192F; 
     color: #F8F9FA;
-    padding-top: 56px; /* Agar konten tidak tertutup fixed navbar */
+    padding-top: 56px; 
 }
 
 a {
-    color: #FF6600; /* Link default berwarna oranye */
+    color: #FF6600; 
 }
 
 a:hover {
@@ -22,8 +22,8 @@ a:hover {
 
 /* 2. Gaya Navbar (Header) */
 #mainNav {
-    background-color: rgba(10, 25, 47, 0.95); /* Sedikit transparan agar terlihat elegan */
-    border-bottom: 2px solid #FF6600; /* Garis oranye di bawah navbar */
+    background-color: rgba(10, 25, 47, 0.95); 
+    border-bottom: 2px solid #FF6600; 
     font-weight: 600;
     min-height: 80px;
 }
@@ -41,7 +41,7 @@ a:hover {
 }
 
 #mainNav .navbar-nav .nav-item .nav-link:hover {
-    color: #FF6600; /* Hover oranye */
+    color: #FF6600; 
 }
 
 /* 3. Gaya Tombol Aksi (Kirim Paket Sekarang) */
@@ -252,4 +252,35 @@ a:hover {
 .custom-faq-card .card-body {
     background-color: #0d2140; /* Latar belakang body sedikit lebih terang */
     border-top: none;
+}
+/* 13. Gaya Menu Aktif (Active Menu Item) */
+#mainNav .navbar-nav .nav-item.active .nav-link:not(.nav-button) {
+    /* Menerapkan warna Oranye penuh pada link yang aktif */
+    color: #FF6600 !important; 
+    
+    /* Memberi garis bawah kecil Oranye */
+    border-bottom: 2px solid #FF6600;
+    padding-bottom: 0.7rem; 
+}
+
+/* Pastikan Tombol Aksi (Kirim Paket Sekarang) tidak terpengaruh oleh gaya active biasa */
+#mainNav .nav-item.active .nav-button {
+    /* Gaya tombol aktif/hover tetap menonjol dan berbeda dari link biasa */
+    background-color: #FFA500 !important;
+    color: #000000 !important; 
+}
+/* Sembunyikan Form Pengiriman secara default */
+#form-pengiriman {
+    display: none; 
+}
+
+
+#form-pengiriman .form-control {
+    background-color: #0a192f; 
+    border: 1px solid rgba(255, 102, 0, 0.5); /* Border oranye lebih tipis */
+    color: #FFFFFF;
+}
+
+#form-pengiriman .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.4);
 }
