@@ -1,0 +1,318 @@
+/* Palet Warna:
+   - Navy/Biru Tua (Primary/Latar Belakang): #0A192F (atau #000033)
+   - Oranye (Accent/Aksi): #FF6600
+   - Putih/Abu-abu Terang (Teks): #FFFFFF / #F8F9FA
+*/
+
+/* 1. Aturan Dasar dan Font */
+body {
+    font-family: 'Montserrat', sans-serif; 
+    background-color: #0A192F; 
+    color: #F8F9FA;
+    padding-top: 95px;
+}
+
+a {
+    color: #FF6600; 
+}
+
+a:hover {
+    color: #FFA500;
+}
+
+/* 2. Gaya Navbar (Header) */
+#mainNav {
+    background-color: rgba(10, 25, 47, 0.95); 
+    border-bottom: 2px solid #FF6600; 
+    font-weight: 600;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+}
+
+#mainNav .navbar-brand {
+    color: #FFFFFF;
+    font-weight: 800;
+    font-size: 1.5rem;
+}
+
+#mainNav .navbar-nav .nav-item .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    padding: 0.9rem 1rem;
+    transition: color 0.3s;
+}
+
+#mainNav .navbar-nav .nav-item .nav-link:hover {
+    color: #FF6600; 
+}
+
+/* 3. Gaya Tombol Aksi (Kirim Paket Sekarang) */
+.nav-item .nav-button {
+    background-color: #FF6600 !important;
+    border-radius: 5px;
+    color: #0A192F !important;
+    font-weight: 800;
+    padding: 0.5rem 1rem !important;
+    margin-left: 10px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-item .nav-button:hover {
+    background-color: #FFA500 !important;
+    color: #000000 !important;
+}
+/* Tambahkan ke file Style.css Anda */
+
+/* Dalam file Style.css Anda */
+
+#navbar-logo {
+    height: 70px;
+    margin-right: 5px;
+    vertical-align: middle;
+    position: relative;
+    top: -2px;
+}
+
+/* Penyesuaian tampilan mobile (opsional, tapi disarankan) */
+@media (max-width: 991.98px) {
+    #navbar-logo {
+        /* Sesuaikan juga di mobile */
+        height: 30px; 
+    }
+}
+
+/* 4. Gaya Bagian Utama (Masthead/Hero Section) */
+.masthead {
+    position: relative;
+    overflow: hidden;
+    height: 100vh;
+    min-height: 40rem;
+    padding-top: 5rem;
+    padding-bottom: 0;
+}
+
+#hero-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    object-fit: cover;
+}
+
+/* Dark overlay so text stays readable */
+.masthead::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+/* Text must be above the overlay */
+.masthead .container {
+    position: relative;
+    z-index: 2;
+}
+
+.masthead h1 {
+    font-size: 3.5rem;
+    line-height: 3.5rem;
+    letter-spacing: 0.5rem;
+    color: #FFFFFF;
+    text-shadow: 0px 2px 12px rgba(0, 0, 0, 0.7);
+    -webkit-text-fill-color: unset; /* ← this was the bug */
+}
+
+.masthead h2 {
+    max-width: 20rem;
+    font-weight: 400;
+}
+
+@media (min-width: 992px) {
+    .masthead h1 {
+        font-size: 6.5rem;
+        line-height: 6.5rem;
+    }
+    .masthead h2 {
+        max-width: 30rem;
+    }
+}
+
+/* 5. Gaya Tombol Utama (Hero Button) */
+.btn-primary {
+    background-color: #FF6600;
+    border-color: #FF6600;
+    font-weight: 800;
+    text-transform: uppercase;
+    padding: 1rem 2rem;
+    border-radius: 50rem;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+    background-color: #FFA500 !important;
+    border-color: #FFA500 !important;
+    box-shadow: 0 0 0 0.2rem rgba(255, 102, 0, 0.5) !important;
+}
+
+/* 6. Untuk Layar Kecil (Mobile) */
+@media (min-width: 992px) {
+    .masthead {
+        height: 100vh;
+        padding-top: 0;
+    }
+    .masthead h1 {
+        font-size: 6.5rem;
+        line-height: 6.5rem;
+    }
+    .masthead h2 {
+        max-width: 30rem;
+    }
+}
+/* 7. Gaya Bagian Umum (page-section) */
+.page-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    /* Memberi sedikit background variasi agar tidak terlalu datar */
+    background-color: #0d2140; 
+}
+
+/* Mengatur item fitur di bagian Kirim Paket */
+.feature-item {
+    transition: transform 0.3s ease;
+}
+
+.feature-item:hover {
+    /* Efek hover untuk membuat item terasa interaktif */
+    transform: translateY(-10px); 
+    background-color: rgba(255, 102, 0, 0.1); /* Latar belakang oranye tipis saat hover */
+    border-radius: 10px;
+}
+
+.feature-item h3 {
+    color: #FFFFFF; /* Judul kecil tetap putih */
+    font-weight: 600;
+}
+
+.feature-item p {
+    font-size: 0.95rem;
+}
+/* 10. Gaya Icon Pengiriman */
+
+.delivery-icon {
+    /* Mengatur dimensi yang seragam */
+    width: 200px;
+    height: 200px; 
+    
+    /* Memastikan gambar mengisi ruang tanpa meregang, memotong jika perlu */
+    object-fit: cover; 
+    
+    /* Memberi bentuk melingkar atau persegi dengan sudut tumpul */
+    border-radius: 10px;
+    
+    /* Opsional: Efek border untuk menonjolkan gambar */
+    border: 3px solid #FF6600;
+}
+/* 8. Gaya Bagian Lacak (Tracking Form) */
+#lacak {
+    /* Menggunakan warna Navy murni untuk kontras dari section di atas/bawahnya */
+    background-color: #0A192F; 
+}
+
+.custom-tracking-form .form-control {
+    background-color: #0d2140; /* Input dengan background lebih gelap */
+    border: 1px solid #FF6600;
+    color: #FFFFFF;
+}
+
+.custom-tracking-form .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.custom-tracking-form .btn-primary {
+    /* Overwrite radius agar menyatu dengan input */
+    border-radius: 0 50rem 50rem 0 !important; 
+    font-weight: 600;
+}
+/* 11. Gaya Bagian Tentang Kami (#tentang) */
+#tentang {
+    /* Menggunakan warna Navy murni untuk kontras dari section #ongkir di atasnya */
+    background-color: #0A192F; 
+}
+
+/* Mengatur ukuran font untuk paragraf utama */
+#tentang .lead {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+/* 12. Gaya Bagian Pusat Bantuan / FAQ (#bantuan) */
+#bantuan {
+    background-color: #0d2140; /* Warna section yang berbeda dari #tentang */
+}
+
+.custom-faq-card {
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    background-color: #0A192F; /* Latar belakang card Navy gelap */
+}
+
+.custom-faq-card .card-header {
+    background-color: #0A192F;
+    border-bottom: 1px solid rgba(255, 102, 0, 0.3); /* Garis pemisah oranye tipis */
+    padding: 0;
+}
+
+.custom-faq-card .card-header .btn-link {
+    color: #FFFFFF; /* Teks pertanyaan berwarna putih */
+    font-weight: 600;
+    text-decoration: none;
+    width: 100%; /* Agar tombol selebar card */
+    text-align: left;
+    padding: 1rem 1.25rem;
+    transition: color 0.3s;
+}
+
+.custom-faq-card .card-header .btn-link:hover {
+    color: #FF6600; /* Teks hover berwarna oranye */
+}
+
+.custom-faq-card .card-body {
+    background-color: #0d2140; /* Latar belakang body sedikit lebih terang */
+    border-top: none;
+}
+/* 13. Gaya Menu Aktif (Active Menu Item) */
+#mainNav .navbar-nav .nav-item.active .nav-link:not(.nav-button) {
+    /* Menerapkan warna Oranye penuh pada link yang aktif */
+    color: #FF6600 !important; 
+    
+    /* Memberi garis bawah kecil Oranye */
+    border-bottom: 2px solid #FF6600;
+    padding-bottom: 0.7rem; 
+}
+
+/* Pastikan Tombol Aksi (Kirim Paket Sekarang) tidak terpengaruh oleh gaya active biasa */
+#mainNav .nav-item.active .nav-button {
+    /* Gaya tombol aktif/hover tetap menonjol dan berbeda dari link biasa */
+    background-color: #FFA500 !important;
+    color: #000000 !important; 
+}
+/* Sembunyikan Form Pengiriman secara default */
+#form-pengiriman {
+    display: none; 
+}
+
+
+#form-pengiriman .form-control {
+    background-color: #0a192f; 
+    border: 1px solid rgba(255, 102, 0, 0.5); /* Border oranye lebih tipis */
+    color: #FFFFFF;
+}
+
+#form-pengiriman .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
